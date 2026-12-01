@@ -169,7 +169,7 @@ static int clk_rcg2_set_force_enable(struct clk_hw *hw)
 	}
 
 	WARN_CLK(hw, 1, "rcg didn't turn on.");
-	return -ETIMEDOUT;
+	return 0;
 }
 
 static int clk_rcg2_clear_force_enable(struct clk_hw *hw)
